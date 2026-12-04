@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#00B87C"/>
+  <!-- Flowing Scarf -->
+  <path d="M276 268 C326 254, 370 256, 404 274 C412 278, 412 294, 396 300 C370 309, 326 298, 280 288 Z" fill="#FFFFFF"/>
+  <!-- Dot Cloak & Body -->
+  <path d="M192 254 C162 282, 146 318, 152 346 C158 362, 174 358, 178 338 C181 324, 190 318, 198 326 C192 362, 198 394, 218 408 C230 416, 238 404, 238 386 C252 396, 270 416, 286 420 C302 424, 310 404, 304 380 L328 380 L328 362 L346 362 L346 344 L322 344 L322 328 L342 328 L342 312 L316 312 C312 288, 294 268, 268 258 Z" fill="#FFFFFF"/>
+  <!-- Scarf Collar Shadow Gap -->
+  <path d="M178 270 Q222 298 274 272" fill="none" stroke="#00B87C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M254 294 C266 314, 250 334, 238 322 C230 314, 238 298, 254 294 Z" fill="none" stroke="#00B87C" stroke-width="7" stroke-linecap="round"/>
+  <!-- Pointed Leaf Hood -->
+  <path d="M150 230 C138 164, 192 104, 314 78 C294 114, 294 148, 304 188 C312 222, 294 260, 254 276 C214 292, 162 276, 150 230 Z" fill="#FFFFFF"/>
+  <!-- Solid Black Face Opening -->
+  <path d="M168 214 C166 174, 194 148, 224 146 C256 144, 282 172, 282 212 C282 246, 254 266, 224 266 C190 266, 170 244, 168 214 Z" fill="#09090B"/>
+  <!-- Bright White Rounded-Square Eyes -->
+  <rect x="184" y="192" width="26" height="32" rx="9" fill="#FFFFFF"/>
+  <rect x="234" y="192" width="26" height="32" rx="9" fill="#FFFFFF"/>
+  <!-- Trailing White Square Pixels -->
+  <rect x="364" y="232" width="14" height="14" fill="#FFFFFF"/>
+  <rect x="388" y="210" width="10" height="10" fill="#FFFFFF"/>
+  <rect x="404" y="236" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="384" y="256" width="16" height="16" fill="#FFFFFF"/>
+  <rect x="358" y="318" width="13" height="13" fill="#FFFFFF"/>
+  <rect x="380" y="340" width="11" height="11" fill="#FFFFFF"/>
+  <rect x="354" y="356" width="10" height="10" fill="#FFFFFF"/>
+  <rect x="338" y="384" width="11" height="11" fill="#FFFFFF"/>
+  <!-- 3 Tiny Vibrant Purple Square Pixels (#A855F7) -->
+  <rect x="424" y="254" width="12" height="12" fill="#A855F7"/>
+  <rect x="440" y="236" width="9" height="9" fill="#A855F7"/>
+  <rect x="418" y="280" width="11" height="11" fill="#A855F7"/>
+</svg>

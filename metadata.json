@@ -1,0 +1,8 @@
+{
+  "name": "Remix MIVRA Quest",
+  "description": "لعبة مغامرات ومنصّات فيزيائية ثنائية الأبعاد من تطوير MIVRA (ميرفا) — ساعد دوت على استعادة ألوان العالم وأرواح أصدقائه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
