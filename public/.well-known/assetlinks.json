@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.mirvax_quest.twa",
+        "sha256_cert_fingerprints": ["80:F8:81:A3:AE:BD:5C:C2:41:61:9B:C7:E4:D3:56:FB:CA:E2:EC:A3:C0:AB:9D:50:3D:44:CF:08:59:65:09:88"]
+      }
+    }]
