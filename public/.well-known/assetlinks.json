@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "app.vercel.mirvax_quest.twa",
-        "sha256_cert_fingerprints": ["80:F8:81:A3:AE:BD:5C:C2:41:61:9B:C7:E4:D3:56:FB:CA:E2:EC:A3:C0:AB:9D:50:3D:44:CF:08:59:65:09:88"]
+        "sha256_cert_fingerprints": ["CB:DD:55:C6:A8:F7:76:19:9F:2D:0D:36:BF:7E:2F:9D:2E:27:8B:51:65:B5:E4:EB:68:5D:D8:69:CA:CB:F9:E2"]
       }
     }]
